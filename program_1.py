@@ -2,6 +2,7 @@ def main():
     print('My first git program')
     print('salam')
     print('hello')
+    print('world')
 
 
 if __name__ == '__main__':
